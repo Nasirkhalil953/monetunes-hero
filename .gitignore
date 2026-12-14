@@ -1,0 +1,11 @@
+node_modules
+dist
+.vite-react-ssg-temp
+.env
+.env.*
+.DS_Store
+*.log
+.vercel
+*.tsbuildinfo
+
+.vercel
